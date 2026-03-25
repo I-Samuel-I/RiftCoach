@@ -1,4 +1,6 @@
+import { Gamepad, Image, Send } from "lucide-react";
 import NavBar from "./components/navbar";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -8,7 +10,8 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative mx-auto flex w-full max-w-6xl mt-30 mb-50 flex-col gap-10 px-6 pb-14 pt-10 md:min-h-[70vh] md:flex-row md:items-center md:gap-16 md:pb-16">
         <div className="flex-1 text-center md:text-left">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-rift-purple/30 bg-rift-purple/10 px-4 py-2 text-xs font-medium uppercase tracking-wide text-rift-purple">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-rift-purple/30 bg-rift-purple/10 px-4 py-2 
+          text-xs font-medium uppercase tracking-wide text-rift-purple ">
             IA treinada para o patch atual
           </div>
           <h1 className="text-4xl font-semibold leading-tight text-slate-100 md:text-6xl lg:text-7xl">
@@ -25,15 +28,17 @@ export default function Home() {
 
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4 md:justify-start">
-            <a className="inline-flex items-center justify-center rounded-xl bg-rift-purple px-8 py-4 text-sm font-semibold text-white shadow-[0_8px_24px_rgba(109,40,217,0.45)]">
+            <Link href="/chat" className="inline-flex items-center justify-center rounded-xl bg-rift-purple px-8 py-4 text-sm font-semibold 
+            text-white shadow-[0_8px_24px_rgba(109,40,217,0.45)] ">
               Testar Chatbot
-            </a>
-            <a className="inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/5 px-8 py-4 text-sm font-semibold text-slate-200">
+            </Link>
+            <a href="#example-bot" className=" cursor-pointer inline-flex items-center justify-center rounded-xl border 
+            border-white/10 hover:bg-white/5 px-8 py-4 text-sm font-semibold text-slate-200 transition-all">
               Ver como funciona
             </a>
           </div>
         </div>
-        <div className="flex-1">
+        <div className="flex-1 shadow-[0_8px_24px_rgba(109,40,217,0.45)]">
           <div className="mx-auto w-full max-w-md rounded-3xl border border-white/10 bg-white/5 p-6 shadow-[0_20px_60px_rgba(15,23,42,0.45)] md:max-w-none">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
@@ -85,11 +90,13 @@ export default function Home() {
         </div>
 
         <div className="relative grid gap-10 md:grid-cols-3">
-          <div className="absolute left-1/2 top-10 hidden h-px w-[70%] -translate-x-1/2 bg-white/10 md:block" />
+
 
           <div className="text-center">
-            <div className="relative mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-full border border-white/10 bg-white/5">
-              <div className="h-7 w-7 rounded-md border border-rift-purple/40 bg-rift-purple/10" />
+            <div className="relative mx-auto mb-5 flex h-25 w-25 items-center justify-center rounded-full border border-white/10 
+            hover:bg-white/5 shadow-[0_8px_24px_rgba(109,40,217,0.45)] hover:scale-110 hover:rotate-6 
+            transition-all  duration-200">
+              <Image color="#6d29d9" size={40} />
               <span className="absolute -right-1 -top-1 flex h-7 w-7 items-center justify-center rounded-full bg-rift-purple text-xs font-semibold text-white">
                 1
               </span>
@@ -97,29 +104,40 @@ export default function Home() {
             <h3 className="text-lg font-semibold text-slate-100">
               Tire um Print
             </h3>
-            <p className="mt-2 text-sm text-slate-400">
+            <p className="mt-3 text-sm text-slate-400 ">
               Capture a tela de carregamento ou o lobby da partida.
             </p>
           </div>
 
           <div className="text-center">
-            <div className="relative mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-full border border-white/10 bg-white/5">
-              <div className="h-7 w-7 rotate-45 border-l-2 border-t-2 border-rift-purple/70" />
+          
+              
+         
+            <div className=" relative mx-auto mb-5 flex h-25 w-25 items-center justify-center rounded-full border border-white/10 hover:bg-white/5
+            hover:scale-110 hover:rotate-6 transition-all
+            before:absolute before:right-full before:h-0.5 before:w-60 before:bg-gradient-to-l before:from-[#2D1D62] before:to-transparent
+            after:absolute after:left-full  after:h-0.5 after:w-60 after:bg-gradient-to-r after:from-[#2D1D62] after:to-transparent
+            ">
+              <Send color="#6d29d9" size={40} />
               <span className="absolute -right-1 -top-1 flex h-7 w-7 items-center justify-center rounded-full bg-rift-purple text-xs font-semibold text-white">
                 2
               </span>
             </div>
+
             <h3 className="text-lg font-semibold text-slate-100">
               Envie para o Bot
             </h3>
-            <p className="mt-2 text-sm text-slate-400">
+
+            <p className="mt-3 text-sm text-slate-400">
               Arraste a imagem ou descreva o seu campeão e oponente.
             </p>
           </div>
 
           <div className="text-center">
-            <div className="relative mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-full border border-white/10 bg-white/5">
-              <div className="h-0 w-0 border-b-[14px] border-l-[10px] border-r-[10px] border-b-rift-purple/70 border-l-transparent border-r-transparent" />
+            <div className="relative mx-auto mb-5 flex h-25 w-25 items-center justify-center rounded-full border 
+            border-white/10 hover:bg-white/5 shadow-[0_8px_24px_rgba(109,40,217,0.45)] hover:scale-110 hover:rotate-6 
+            transition-all  duration-200">
+              <Gamepad color="#6d29d9" size={40} />
               <span className="absolute -right-1 -top-1 flex h-7 w-7 items-center justify-center rounded-full bg-rift-purple text-xs font-semibold text-white">
                 3
               </span>
@@ -127,7 +145,7 @@ export default function Home() {
             <h3 className="text-lg font-semibold text-slate-100">
               Receba a Build
             </h3>
-            <p className="mt-2 text-sm text-slate-400">
+            <p className="mt-3 text-sm text-slate-400">
               Runas, itens e dicas estratégicas instantaneamente.
             </p>
           </div>
@@ -135,7 +153,7 @@ export default function Home() {
       </section>
 
       {/* Example Bot */}
-      <section className="relative min-h-screen  mx-auto w-full max-w-6xl px-6 pb-24 pt-10">
+      <section id="example-bot" className="relative mb-30 mx-auto w-full max-w-6xl px-6 pb-24 pt-10">
         <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center">
           <div>
             <h2 className="text-3xl font-semibold text-slate-100 md:text-4xl">
@@ -254,7 +272,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="relative mx-auto w-full max-w-6xl px-6 pb-10 pt-8">
+      <section className="relative mx-auto w-full mb-20 max-w-6xl px-6 pb-10 pt-8">
         <div className="rounded-[32px] border border-rift-purple/20 bg-gradient-to-br from-white/5 via-white/5 to-rift-purple/10 px-8 py-12 text-center shadow-[0_30px_80px_rgba(2,6,23,0.6)] md:px-16">
           <h2 className="text-3xl font-semibold text-slate-100 md:text-4xl">
             Pronto para subir de elo?

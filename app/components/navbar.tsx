@@ -1,8 +1,9 @@
 import { Crown, Home, MessageSquare, Settings, Shield } from "lucide-react"
+import Link from "next/link"
 
 export default function NavBar() {
     return (
-        <nav className="w-full px-6 py-4 fixed">
+        <nav className="w-full px-6 py-4 fixed z-10">
             <div className="mx-auto flex w-full max-w-4xl items-center justify-between rounded-full border border-white/10 bg-rift-deep/90 px-4 py-3 shadow-[0_10px_40px_rgba(2,6,23,0.45)] backdrop-blur">
                 <div className="flex items-center gap-3">
                     <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-rift-purple to-rift-blue text-white">
@@ -21,10 +22,10 @@ export default function NavBar() {
                         </button>
                     </li>
                     <li>
-                        <button className="flex items-center gap-2 rounded-full px-4 py-2 text-slate-300 hover:text-slate-100">
+                        <Link href="/chat" className="flex items-center gap-2 rounded-full px-4 py-2 text-slate-300 hover:text-slate-100">
                             <MessageSquare className="h-4 w-4" />
                             Chatbot
-                        </button>
+                        </Link>
                     </li>
                     <li>
                         <button className="flex items-center gap-2 rounded-full px-4 py-2 text-slate-300 hover:text-slate-100">
